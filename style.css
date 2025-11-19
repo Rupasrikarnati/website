@@ -1,0 +1,130 @@
+:root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --radius: 12px;
+  --maxw: 900px;
+  --gap: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: linear-gradient(180deg, var(--bg), #ffffff);
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 32px;
+}
+
+/* Main card container */
+.card {
+  width: 100%;
+  max-width: var(--maxw);
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: 0 8px 30px rgba(16, 24, 40, 0.06);
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: var(--gap);
+  align-items: start;
+}
+
+/* Responsive layout for small screens */
+@media (max-width: 760px) {
+  .card {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .avatar {
+    order: -1;
+    justify-self: center;
+  }
+
+  .avatar img {
+    width: 220px;
+  }
+}
+
+/* Text styling */
+h1 {
+  margin: 0 0 8px 0;
+  font-size: 1.6rem;
+  color: var(--accent);
+}
+
+h2 {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+  color: #0b1220;
+}
+
+p {
+  margin: 0 0 16px 0;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* Links */
+a.simple-link {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a.simple-link:hover {
+  text-decoration: underline;
+}
+
+/* Image styling */
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar img {
+  width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.08);
+  display: block;
+}
+
+/* Button styling */
+.actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button.primary {
+  background: var(--accent);
+  color: white;
+  border: 0;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.12);
+}
+
+button.primary:active {
+  transform: translateY(1px);
+}
+
+/* Status text */
+.meta {
+  margin-top: 18px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
